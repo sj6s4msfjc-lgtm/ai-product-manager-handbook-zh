@@ -1,75 +1,64 @@
-# AI 产品经理全栈知识库（中文）
+# AI 产品经理全栈课程（中文）
 
-一套从零基础到能独立定义、验证、交付和运营 AI 产品的开源学习手册。
+一套从零基础到能定义、验证、交付和运营 AI 产品的项目制开源课程。
 
-> “全部知识”不等于收藏全部链接。本仓库用 AI 产品完整生命周期组织知识：发现真实问题 → 判断 AI 适配度 → 设计数据与模型方案 → 建立评测 → 交付与上线 → 安全治理 → 增长和商业化。
+第一版解决“应该学什么”；第二版进一步解决“为什么、怎么做、做成什么样”。每个核心知识点采用同一教学闭环：
 
-## 适合谁
+> 真实场景 → 原始证据 → 分析过程 → 方法解释 → 正反例 → 速查卡 → 练习 → 参考答案 → 项目应用 → 换场景迁移
 
-- 想转型 AI 产品经理的传统产品、运营、设计、咨询、研发人员
-- 正在做 Copilot、RAG、Agent、多模态或预测类产品的产品经理
-- 需要准备 AI 产品面试、作品集和案例分析的人
-- 创业者、业务负责人和需要与算法团队协作的人
+## 你会完成什么
 
-不要求先学高等数学或成为算法工程师。你需要达到的是“能做产品决策的技术理解”：知道能力边界、关键变量、成本、风险、评测方法，以及什么时候应该让工程或算法专家介入。
+课程使用“一条主线 + 多个对比案例”：
 
-## 一张图看懂能力结构
+- **贯穿项目**：[企业知识库客服助手](projects/customer-support-assistant/README.md)。从问题发现开始，依次完成搜索基线、AI 方案、Eval、安全、上线和商业分析，最终形成作品集。
+- **对比案例**：[AI 面试教练、流失预测、发票识别、会议行动助手和内容 Copilot](case-library/README.md)，用于理解不同产品类型的决策差异。
+- **真实开源实验**：[Microsoft、OpenAI、Promptfoo、OWASP 等仓库的任务化导航](labs/open-source-labs.md)，明确读什么、运行什么、提交什么，而不是只堆链接。
 
-| 能力层 | 你要回答的问题 | 关键产出 |
-|---|---|---|
-| 产品基本功 | 为谁解决什么问题，为什么现在做？ | 用户研究、机会地图、PRD、路线图 |
-| AI 技术判断 | AI 是否必要，选规则/传统 ML/LLM/RAG/Agent？ | 方案树、数据需求、可行性假设 |
-| 体验与评测 | 非确定性结果怎样才算“足够好”？ | Eval 数据集、评分标准、兜底体验 |
-| 工程与交付 | 如何稳定、快速、可观测、可回滚？ | SLO、成本预算、监控与发布计划 |
-| 治理与商业 | 如何安全合规并形成持续价值？ | 风险登记、KPI、单位经济模型 |
+## 零基础从这里开始
 
-## 推荐阅读顺序
+1. 阅读[开始之前](start-here/00-before-you-start.md)，选择无代码或轻代码路线。
+2. 用[术语表](start-here/glossary.md)查概念，不要求第一次全部背会。
+3. 完成[30 分钟第一次体验](start-here/01-first-30-minutes.md)，先看到搜索基线如何工作。
+4. 按[12 周学习计划](learning-plan/12-weeks.md)推进，每周都产生项目文件。
 
-1. [角色与学习地图](docs/00-role-and-roadmap.md)
-2. [产品管理基本功](docs/01-product-fundamentals.md)
-3. [AI、机器学习与大模型基础](docs/02-ai-ml-llm-foundations.md)
-4. [AI 机会发现与可行性判断](docs/03-opportunity-discovery.md)
-5. [AI 产品方案设计](docs/04-solution-design.md)
-6. [数据、实验与 AI 评测](docs/05-data-and-evaluation.md)
-7. [AI 体验设计](docs/06-ai-ux.md)
-8. [交付、LLMOps 与运营](docs/07-delivery-and-llmops.md)
-9. [安全、隐私与负责任 AI](docs/08-safety-governance.md)
-10. [指标、增长与商业化](docs/09-metrics-and-business.md)
-11. [RAG、Agent 与多模态进阶](docs/10-advanced-systems.md)
-12. [作品集与面试](docs/11-portfolio-and-interview.md)
+不要求高等数学，也不要求从零训练模型。轻代码路线需要能复制命令、修改文本和运行 Python；无代码路线可用表格、聊天模型和人工评审完成主要产品训练。
 
-如果目标是快速转型，直接执行 [12 周学习与实战计划](learning-plan/12-weeks.md)。
+## 课程地图
 
-## 实战模板
+| 阶段 | 核心问题 | 章节 | 项目产出 |
+|---|---|---|---|
+| 认识角色 | AI PM 多负责什么？ | [00 角色与地图](docs/00-role-and-roadmap.md) | 能力自评 |
+| 找对问题 | 为谁解决什么问题？ | [01 产品基本功](docs/01-product-fundamentals.md) | 访谈分析、问题陈述、细分、JTBD、市场模型 |
+| 做技术判断 | 规则、ML、LLM、RAG、Agent 怎么选？ | [02 AI 基础](docs/02-ai-ml-llm-foundations.md) | 方案树和失败样本 |
+| 判断机会 | 值得做、能做、该不该做吗？ | [03 机会发现](docs/03-opportunity-discovery.md) | 机会画布和实验 |
+| 设计产品 | 正常和失败流程是什么？ | [04 方案设计](docs/04-solution-design.md) | AI PRD |
+| 定义“好” | 非确定性结果如何验收？ | [05 数据与评测](docs/05-data-and-evaluation.md) | Eval 集和评测报告 |
+| 设计信任 | 用户何时信、何时检查？ | [06 AI 体验](docs/06-ai-ux.md) | 失败与接管体验 |
+| 交付运营 | 如何稳定、可观测、可回滚？ | [07 LLMOps](docs/07-delivery-and-llmops.md) | SLO、监控和灰度方案 |
+| 管理风险 | 如何保护用户与组织？ | [08 安全治理](docs/08-safety-governance.md) | 风险登记和红队样本 |
+| 形成价值 | 指标、成本和定价如何连接？ | [09 指标商业](docs/09-metrics-and-business.md) | 指标树和单位经济 |
+| 理解进阶 | RAG、Agent、多模态何时值得？ | [10 进阶系统](docs/10-advanced-systems.md) | 架构对比 |
+| 展示能力 | 如何形成可信作品集？ | [11 作品集面试](docs/11-portfolio-and-interview.md) | 完整案例 |
+
+## 实战资产
 
 - [AI 机会评估画布](templates/ai-opportunity-canvas.md)
 - [AI PRD](templates/ai-prd.md)
 - [评测计划](templates/evaluation-plan.md)
 - [风险登记表](templates/risk-register.md)
 - [上线检查清单](templates/launch-checklist.md)
+- [填写完成的参考产出](projects/customer-support-assistant/artifacts/)
+- [练习与参考答案](exercises/README.md)
+- [全课程自测题与答案](exercises/self-checks.md)
 
-## AI 产品经理的最小闭环
+## 本课程如何使用开源内容
 
-1. 从高频、高价值、当前体验差的问题出发，不从“必须用 AI”出发。
-2. 写清用户任务、成功结果、失败代价和人工基线。
-3. 用最便宜的方法验证价值：人工服务、提示词原型或小样本数据。
-4. 建立代表真实流量的 Eval 集，再比较模型和架构。
-5. 同时优化质量、延迟、成本、安全与可解释性，而非只看 Demo。
-6. 小流量上线，保留人工确认、拒答、降级和回滚路径。
-7. 把线上失败样本送回评测集，形成“分析—测量—改进”飞轮。
+正文和项目为原创教学内容；外部仓库用于可复现实验和延伸学习。课程不复制第三方内容，使用时遵守各仓库许可证。完整资源评级见[GitHub 资源导航](resources/github-repositories.md)。
 
-## 精选 GitHub 原始资料
+## 学完的最低标准
 
-本仓库是原创结构化整理。底层学习资料来自 Microsoft、OpenAI、DAIR.AI、OWASP 等公开仓库，以及优秀的产品管理资源库。完整说明、适用阶段和选择理由见 [GitHub 资源导航](resources/github-repositories.md)。使用外部材料时请遵守各自许可证。
-
-## 维护原则
-
-- 优先官方文档、原始仓库和可复现案例
-- 区分稳定原则与快速变化的工具清单
-- 每个技术概念必须能落到产品决策、指标或风险上
-- 不把提示词技巧当作完整的 AI 产品方法论
-- 不承诺“零幻觉”；通过评测、约束与体验设计管理风险
+你应能拿出证据回答：为什么这个问题值得解决、为什么需要或不需要 AI、如何定义质量、最严重失败是什么、怎样灰度和回滚、单位经济是否成立。能展示一个成功 Demo 还不够；还要展示基线、失败、评测、取舍和复盘。
 
 ## License
 
-本仓库原创内容采用 [MIT License](LICENSE)。外部链接内容版权与许可证归原作者所有。
+原创内容采用 [MIT License](LICENSE)。外部链接内容版权与许可证归原作者所有。
