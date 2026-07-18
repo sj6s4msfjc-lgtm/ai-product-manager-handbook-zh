@@ -45,7 +45,7 @@
 |---|---|---|---|
 | [openai/evals](https://github.com/openai/evals) | 概念 | 理解可复现评测的结构 | 测试样本、评分器、回归比较 |
 | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 实战 | 提示、模型和 RAG 的测试框架 | 测试矩阵、断言、红队、CI |
-| [explodinggradients/ragas](https://github.com/explodinggradients/ragas) | 专题 | RAG 评测常用框架 | 忠实度、答案相关性、检索质量 |
+| [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) | 专题 | RAG 评测常用框架（当前规范仓库） | 忠实度、答案相关性、检索质量 |
 | [langfuse/langfuse](https://github.com/langfuse/langfuse) | 生产 | LLM 可观测、提示管理和评测 | Trace、成本、延迟、线上数据集 |
 | [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 生产 | AI 可观测与评测 | Tracing、漂移、错误分析 |
 | [evidentlyai/evidently](https://github.com/evidentlyai/evidently) | 生产 | ML/LLM 质量监控 | 数据漂移、质量报表、监控 |
@@ -84,3 +84,5 @@
 - 每学一个主题，必须产出一个产品文档、实验或可演示原型。
 - 所有外部模板都应改写为自己的业务场景，不要机械搬运。
 - 每季度复核工具与仓库；产品原则、风险框架和评测思维可长期保留。
+
+零基础不要直接从大型框架源码开始。课程已经把关键资源转成[任务化开源实验](../labs/open-source-labs.md)：指定阅读范围、运行目标、提交物和通过标准。
