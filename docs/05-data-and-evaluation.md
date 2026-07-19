@@ -1,5 +1,8 @@
 # 05｜数据、实验与 AI 评测
 
+> [!TIP]
+> 埋点、漏斗、留存、队列、SQL、A/B、显著性和因果先见[15 产品分析与实验](15-product-analytics-and-experimentation.md)；本章进一步讲 AI 的离线/在线评测与错误分层。
+
 > 🧭 **位置**：[课程首页](../README.md) → 生命周期 4：数据、评测与实验 → 05 数据与评测 → [06 AI 体验](06-ai-ux.md)
 
 ## 学完你应该能做到
@@ -81,4 +84,4 @@
 
 ---
 
-⬅️ [04 方案设计](04-solution-design.md) · 🗺️ [课程首页](../README.md) · ➡️ [06 AI 体验](06-ai-ux.md)
+⬅️ [15 产品分析与实验](15-product-analytics-and-experimentation.md) · 🗺️ [课程首页](../README.md) · ➡️ [06 AI 体验](06-ai-ux.md)

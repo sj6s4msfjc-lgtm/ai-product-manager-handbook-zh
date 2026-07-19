@@ -1,5 +1,8 @@
 # 03｜AI 机会发现与可行性判断
 
+> [!TIP]
+> 进入机会判断前，先完成[12 业务环境](12-business-context-and-stakeholders.md)和[13 市场战略](13-market-strategy-and-business-model.md)，避免把“模型能做”误当成“公司值得做”。
+
 > 🧭 **位置**：[课程首页](../README.md) → 生命周期 2：机会判断 → 03 机会发现 → [04 方案设计](04-solution-design.md)
 
 ## 学完你应该能做到
@@ -72,4 +75,4 @@ AI MVP 要验证最关键风险，不一定是功能最少。可以只支持一�
 
 ---
 
-⬅️ [02 AI 基础](02-ai-ml-llm-foundations.md) · 🗺️ [课程首页](../README.md) · ➡️ [04 方案设计](04-solution-design.md)
+⬅️ [02 AI 基础](02-ai-ml-llm-foundations.md) · 🗺️ [课程首页](../README.md) · ➡️ [14 产品设计与交付](14-product-design-and-delivery.md)

@@ -63,4 +63,4 @@
 
 ---
 
-⬅️ [05 数据与评测](05-data-and-evaluation.md) · 🗺️ [课程首页](../README.md) · ➡️ [07 交付运营](07-delivery-and-llmops.md)
+⬅️ [05 数据与评测](05-data-and-evaluation.md) · 🗺️ [课程首页](../README.md) · ➡️ [08 安全治理](08-safety-governance.md)

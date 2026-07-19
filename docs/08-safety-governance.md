@@ -62,4 +62,4 @@
 
 ---
 
-⬅️ [07 交付运营](07-delivery-and-llmops.md) · 🗺️ [课程首页](../README.md) · ➡️ [09 指标商业](09-metrics-and-business.md)
+⬅️ [06 AI 体验](06-ai-ux.md) · 🗺️ [课程首页](../README.md) · ➡️ [07 交付运营](07-delivery-and-llmops.md)

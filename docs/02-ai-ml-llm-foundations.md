@@ -1,5 +1,8 @@
 # 02｜AI、机器学习与大模型：为了做方案判断而学
 
+> [!TIP]
+> 本章建立生成式 AI 选择基础；分类、预测、推荐、搜索、阈值和漂移见[17 传统 AI 与决策产品](17-traditional-ai-and-decision-products.md)。
+
 > 🧭 **位置**：[课程首页](../README.md) → 生命周期 2：技术与机会判断 → 02 AI 基础 → [03 机会发现](03-opportunity-discovery.md)
 
 ## 学完你应该能做到

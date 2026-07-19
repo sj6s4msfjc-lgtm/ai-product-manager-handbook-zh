@@ -75,4 +75,4 @@
 
 ---
 
-⬅️ [10 进阶系统](10-advanced-systems.md) · 🗺️ [课程首页](../README.md) · ➡️ [12 周学习计划](../learning-plan/12-weeks.md)
+⬅️ [19 高级结业项目](19-senior-capstone.md) · 🗺️ [课程首页](../README.md) · ➡️ [12 周学习计划](../learning-plan/12-weeks.md)

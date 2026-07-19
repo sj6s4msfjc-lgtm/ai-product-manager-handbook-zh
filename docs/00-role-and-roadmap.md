@@ -1,6 +1,6 @@
 # 00｜产品经理与 AI 产品经理：角色、流程和学习地图
 
-> 🧭 **位置**：[课程首页](../README.md) → [产品完整生命周期](../start-here/product-lifecycle.md) → 00 角色与地图 → [01 产品基本功](01-product-fundamentals.md)
+> 🧭 **位置**：[课程首页](../README.md) → [产品完整生命周期](../start-here/product-lifecycle.md) → 00 角色与地图 → [12 业务环境](12-business-context-and-stakeholders.md)
 
 ## 🎯 学完你应该能做到
 
@@ -8,7 +8,7 @@
 - 区分传统 PM 的共同责任与 AI PM 新增责任
 - 区分 AI 功能型、AI 原生应用型和 AI 平台型 PM
 - 根据起点自评直接进入对应章节
-- 知道课程为何按这条路径学习，而不是把 00—11 当作一组孤立文章
+- 知道课程为何按生命周期学习，而不是把 00—19 当作一组孤立文章
 
 ## 产品经理到底做什么
 
@@ -82,10 +82,10 @@ flowchart TB
 
 | 等级 | 能力证明 | 推荐路径 |
 |---|---|---|
-| L1 入门：能说明白 | 能区分问题与方案，完成访谈、竞品、原型和基础 PRD | 00 → 01 → 03 → 04 |
-| L2 独立：能做闭环 | 能定义 Eval、上线门槛、兜底、指标、风险与成本 | 02 → 05 → 06 → 07 → 08 → 09 |
-| L3 进阶：能做系统 | 能处理 RAG/Agent、多模态、路由、平台化和规模治理 | 10 + 对比案例 + 开源实验 |
-| L4 负责人：能做组合与组织 | 能规划产品组合、平台、治理、人才和投资节奏 | 全生命周期复盘 + 多产品迁移 |
+| L1 入门：能说明白 | 能区分问题与方案，理解业务、用户、市场并完成基础 PRD | 00 → 12 → 01 → 13 → 03 → 14 |
+| L2 独立：能做闭环 | 能定义方案、数据、Eval、上线门槛、GTM、风险与成本 | 02 → 04 → 15 → 05 → 06 → 08 → 07 → 16 → 09 |
+| L3 进阶：能做系统 | 能处理传统 AI、RAG/Agent、多模态、路由、平台化和规模治理 | 17 → 10 → 18 + 对比案例 + 开源实验 |
+| L4 负责人：能做组合与组织 | 能规划产品组合、平台、治理、投资节奏并处理冲突和事故 | 19 结业项目 + 全生命周期复盘 + 多产品迁移 |
 
 优先掌握工作中高频且难以外包的判断：问题是否值得做、AI 是否适合、质量如何定义、风险是否可接受、如何用证据取舍。数学推导、训练细节和框架 API 按岗位需要深入。
 
@@ -94,13 +94,20 @@ flowchart TB
 | 如果你暂时答不上来 | 先去学习 |
 |---|---|
 | 产品经理完整工作循环是什么？ | [产品完整生命周期](../start-here/product-lifecycle.md) |
+| 公司目标怎样变成产品结果，利益冲突怎么办？ | [12 业务环境](12-business-context-and-stakeholders.md) |
 | 如何从访谈写出不含方案的问题陈述？ | [01 产品基本功](01-product-fundamentals.md#一问题发现不要从我们要做-ai开始) |
 | JTBD 与用户画像分别解决什么？ | [JTBD 与用户画像](../concepts/jtbd-and-persona.md) |
 | TAM 很大为什么仍可能不值得做？ | [市场测算](../concepts/market-sizing.md) |
+| 定位、商业模式、OKR 和路线图是什么关系？ | [13 市场战略](13-market-strategy-and-business-model.md) |
+| 用户旅程、服务蓝图、信息架构和验收标准怎样使用？ | [14 产品设计与交付](14-product-design-and-delivery.md) |
 | 什么时候不用 AI，什么时候选 RAG、微调或 Agent？ | [02 AI 基础](02-ai-ml-llm-foundations.md) |
 | 怎样证明模型质量带来用户结果？ | [05 数据与评测](05-data-and-evaluation.md) |
+| 漏斗、留存、SQL、A/B 和因果如何用于产品决策？ | [15 产品分析与实验](15-product-analytics-and-experimentation.md) |
 | AI 做错时谁接管、怎样回滚？ | [06 AI 体验](06-ai-ux.md) · [07 交付运营](07-delivery-and-llmops.md) |
 | 怎样判断成本、定价和商业模式成立？ | [09 指标与商业](09-metrics-and-business.md) |
+| B2B 从售前、实施到续费要做什么？ | [16 GTM 与客户成功](16-gtm-growth-and-customer-success.md) |
+| 推荐、搜索、分类和预测产品怎样设计？ | [17 传统 AI 与决策产品](17-traditional-ai-and-decision-products.md) |
+| 平台、Build vs Buy、产品组合和事故怎样管理？ | [18 平台与高级影响力](18-platform-portfolio-and-leadership.md) |
 | 平台/API、硬件或强监管产品还要增加什么？ | [产品类型分支](../start-here/product-type-branches.md) |
 
 ## 本节小结：带走这四点
@@ -116,4 +123,4 @@ flowchart TB
 
 ---
 
-⬅️ [产品类型分支](../start-here/product-type-branches.md) · 🗺️ [课程首页](../README.md) · ➡️ [01 产品基本功](01-product-fundamentals.md)
+⬅️ [产品类型分支](../start-here/product-type-branches.md) · 🗺️ [课程首页](../README.md) · ➡️ [12 业务环境与利益相关方](12-business-context-and-stakeholders.md)

@@ -92,6 +92,16 @@ def check_terminology() -> list[str]:
         "Baseline": "基线",
         "Owner": "责任人",
         "Temperature": "采样温度",
+        "OKR": "Objectives and Key Results",
+        "IA": "Information Architecture",
+        "NRR": "Net Revenue Retention",
+        "DX": "Developer Experience",
+        "RTO": "Recovery Time Objective",
+        "RPO": "Recovery Point Objective",
+        "Cohort Analysis": "队列分析",
+        "Statistical Significance": "统计显著性",
+        "Confidence Interval": "置信区间",
+        "Multi-tenancy": "多租户",
     }
     for abbreviation, full_name in required_terms.items():
         if abbreviation not in glossary or full_name not in glossary:
@@ -108,7 +118,7 @@ def check_terminology() -> list[str]:
 def check_exercise_coverage() -> list[str]:
     errors: list[str] = []
     coverage = (ROOT / "exercises/coverage-matrix.md").read_text(encoding="utf-8")
-    for chapter in range(12):
+    for chapter in range(20):
         label = f"{chapter:02d} "
         if label not in coverage:
             errors.append(f"exercise coverage missing chapter {chapter:02d}")
@@ -117,6 +127,14 @@ def check_exercise_coverage() -> list[str]:
         errors.append("self-check answer details tags are unbalanced")
     if self_checks.count("<details>") < 12:
         errors.append("self-checks do not provide answers for all chapters")
+    question_bank = (ROOT / "exercises/question-bank.md").read_text(encoding="utf-8")
+    if question_bank.count("<details>") != question_bank.count("</details>"):
+        errors.append("question-bank answer details tags are unbalanced")
+    for chapter in range(20):
+        if f"## {chapter:02d} " not in question_bank:
+            errors.append(f"question bank missing chapter {chapter:02d}")
+    if question_bank.count("<details>") < 20:
+        errors.append("question bank does not provide answers for all 20 learning units")
     return errors
 
 

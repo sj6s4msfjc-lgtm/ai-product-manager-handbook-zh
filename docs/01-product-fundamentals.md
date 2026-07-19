@@ -349,4 +349,4 @@ RICE、ICE 等框架只负责显式化假设。AI 功能还应考虑数据就绪
 
 ---
 
-⬅️ [00 角色与地图](00-role-and-roadmap.md) · 🗺️ [课程首页](../README.md) · ➡️ [02 AI 基础](02-ai-ml-llm-foundations.md)
+⬅️ [12 业务环境](12-business-context-and-stakeholders.md) · 🗺️ [课程首页](../README.md) · ➡️ [13 市场与战略](13-market-strategy-and-business-model.md)

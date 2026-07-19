@@ -1,5 +1,8 @@
 # 07｜交付、LLMOps 与持续运营
 
+> [!TIP]
+> 通用需求评审、依赖、范围变更和敏捷交付见[14 产品设计与交付](14-product-design-and-delivery.md)；平台多租户、配额、供应商和事故领导力见[18 平台与高级影响力](18-platform-portfolio-and-leadership.md)。
+
 > 🧭 **位置**：[课程首页](../README.md) → 生命周期 5/7：交付、发布与运营 → 07 交付运营 → [08 安全治理](08-safety-governance.md)
 
 ## 学完你应该能做到
@@ -70,4 +73,4 @@ Trace 应能还原一次任务经过哪些组件，但日志要做最小化、�
 
 ---
 
-⬅️ [06 AI 体验](06-ai-ux.md) · 🗺️ [课程首页](../README.md) · ➡️ [08 安全治理](08-safety-governance.md)
+⬅️ [08 安全治理](08-safety-governance.md) · 🗺️ [课程首页](../README.md) · ➡️ [16 GTM 与客户成功](16-gtm-growth-and-customer-success.md)

@@ -1,4 +1,4 @@
-# AI 产品经理全栈课程（中文）｜第三版
+# AI 产品经理全栈课程（中文）｜第三版·完整生命周期版
 
 一套面向零基础、转岗者和初入职场者的开源课程。目标不是背术语或做一个能聊天的 Demo，而是独立走完一个产品从机会出现、立项、发现、设计、交付、发布、增长、运营到退出的完整生命周期，并知道 AI 在哪些环节增加了新的责任。
 
@@ -39,17 +39,21 @@ flowchart LR
 
 ### 主线：一个产品的一生
 
-| 生命周期阶段 | 要回答的决策 | 学习入口 | 最低产出 |
+> [!TIP]
+> **现在共有 20 个核心学习单元，不再拘泥于 12 章。** 编号用于稳定引用；真正的推荐顺序按产品生命周期排列。因此新补的 12—19 会插入原章节之间，11“作品集”最后阅读。
+
+| 生命周期阶段 | 要回答的决策 | 按顺序学习 | 最低产出 |
 |---|---|---|---|
-| 0. 全景与起点 | PM 到底负责什么，我从哪里开始？ | [00 角色与地图](docs/00-role-and-roadmap.md) | 起点自评、学习路线 |
-| 1. 业务、用户与问题 | 谁在什么场景遇到什么障碍？ | [01 产品基本功](docs/01-product-fundamentals.md) | 证据表、问题陈述、JTBD |
-| 2. 技术与机会判断 | 值不值得做，是否需要 AI？ | [02 AI 基础](docs/02-ai-ml-llm-foundations.md) · [03 机会发现](docs/03-opportunity-discovery.md) | 市场模型、机会画布、AI 适配判断 |
-| 3. 策略、方案与验证 | 服务谁、做什么、不做什么，方案可行吗？ | [04 方案设计](docs/04-solution-design.md) · [06 AI 体验](docs/06-ai-ux.md) | 策略页、原型、AI PRD |
-| 4. 数据、评测与实验 | 怎样定义“足够好”，怎样证明改进来自方案？ | [05 数据与评测](docs/05-data-and-evaluation.md) | 指标树、埋点、Eval、实验计划 |
-| 5. 交付、测试与发布 | 怎样稳定上线、验收、回滚和协作？ | [07 交付与 LLMOps](docs/07-delivery-and-llmops.md) · [08 安全治理](docs/08-safety-governance.md) | 发布计划、验收清单、风险登记 |
-| 6. 采用、增长与商业化 | 用户为什么采用、留下和付费？ | [09 指标与商业](docs/09-metrics-and-business.md) | GTM、增长漏斗、单位经济 |
-| 7. 运营、迭代与退场 | 如何监控、修复、扩张、转型或结束？ | [07 交付与 LLMOps](docs/07-delivery-and-llmops.md) · [10 进阶系统](docs/10-advanced-systems.md) | 运营机制、复盘、退场计划 |
-| 8. 能力证明 | 怎样把过程变成可信作品集和工作表达？ | [11 作品集与面试](docs/11-portfolio-and-interview.md) | 完整案例、STAR 复盘 |
+| 0. 全景与起点 | PM 到底负责什么，我从哪里开始？ | [00 角色与地图](docs/00-role-and-roadmap.md) | 起点自评、生命周期图 |
+| 1. 业务与组织 | 公司为何现在做，谁影响结果？ | [12 业务环境、价值链与利益相关方](docs/12-business-context-and-stakeholders.md) | 结果链、价值链、相关方地图 |
+| 2. 用户、市场与战略 | 谁有何问题，市场是否值得，凭什么赢？ | [01 产品基本功](docs/01-product-fundamentals.md) → [13 市场、竞争与商业模式](docs/13-market-strategy-and-business-model.md) | 证据、JTBD、市场模型、产品战略 |
+| 3. AI 与机会判断 | 是否需要 AI，最危险假设是什么？ | [02 AI 基础](docs/02-ai-ml-llm-foundations.md) → [03 机会发现](docs/03-opportunity-discovery.md) | 非 AI 基线、机会画布、Go/No-go |
+| 4. 产品设计与需求 | 流程怎样工作，团队如何交付？ | [14 产品设计与交付](docs/14-product-design-and-delivery.md) → [04 AI 方案设计](docs/04-solution-design.md) | 服务蓝图、原型、PRD、验收标准 |
+| 5. 数据、实验与 Eval | 怎样定义“足够好”，如何证明因果？ | [15 产品分析与实验](docs/15-product-analytics-and-experimentation.md) → [05 AI 数据与评测](docs/05-data-and-evaluation.md) | 指标树、埋点、实验、Eval |
+| 6. 体验、安全与交付 | 如何让概率能力可理解、可靠、可控？ | [06 AI 体验](docs/06-ai-ux.md) → [08 安全治理](docs/08-safety-governance.md) → [07 交付与 LLMOps](docs/07-delivery-and-llmops.md) | 失败体验、HITL、风险登记、发布/回滚 |
+| 7. GTM、增长与商业 | 用户为何采用、留下、付费和续费？ | [16 GTM、增长与客户成功](docs/16-gtm-growth-and-customer-success.md) → [09 指标与商业](docs/09-metrics-and-business.md) | GTM、定价、漏斗、单位经济 |
+| 8. 类型分支与规模化 | 传统 AI、Agent、平台和组合怎样取舍？ | [17 传统 AI 与决策产品](docs/17-traditional-ai-and-decision-products.md) → [10 进阶系统](docs/10-advanced-systems.md) → [18 平台、组合与领导力](docs/18-platform-portfolio-and-leadership.md) | 阈值/干预、架构、平台策略、组合评审 |
+| 9. 综合验证与证明 | 能否处理冲突、异常、退场并讲清证据？ | [19 高级结业项目](docs/19-senior-capstone.md) → [11 作品集与工作表达](docs/11-portfolio-and-interview.md) | 生命周期档案、答辩、作品集 |
 
 ### 支线：通用概念与岗位专项
 
@@ -92,13 +96,17 @@ flowchart LR
 - [贯穿项目参考产出](projects/customer-support-assistant/artifacts/)
 - [练习、答案与评分说明](exercises/README.md)
 - [练习覆盖矩阵](exercises/coverage-matrix.md)
-- [全课程自测题与折叠答案](exercises/self-checks.md)
+- [全课程问题库（00—19，每题附参考答案）](exercises/question-bank.md)
+- [快速自测题与折叠答案](exercises/self-checks.md)
 
 ## 学完的最低标准
 
 你应能拿出证据回答：为什么这个问题值得解决；为什么需要或不需要 AI；服务谁又明确不服务谁；如何定义、评测和监控质量；最严重失败是什么；怎样交付、灰度和回滚；用户为何采用、留存和付费；什么时候应该继续投入、转型或退场。
 
 能展示成功 Demo 还不够。完整作品必须同时展示基线、证据、选择、失败、评测、交付、运营和复盘。
+
+> [!IMPORTANT]
+> 高质量完成[高级结业项目](docs/19-senior-capstone.md)，可以达到“知识、方法、模拟决策和作品证据已接近高级，只差真实复杂产品经历”的候选人水平；真实高级职级仍需要线上结果、跨团队信用、预算责任、长期运营和事故经验，课程不会虚假替代这些经历。
 
 ## 内容版本与外部资料
 

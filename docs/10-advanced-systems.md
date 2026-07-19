@@ -1,5 +1,8 @@
 # 10｜RAG、Agent、多模态与平台化进阶
 
+> [!TIP]
+> 传统预测/推荐/搜索产品见[17 传统 AI 与决策产品](17-traditional-ai-and-decision-products.md)；平台开发者体验、Build vs Buy、产品组合和组织治理见[18 平台与高级影响力](18-platform-portfolio-and-leadership.md)。
+
 > 🧭 **位置**：[课程首页](../README.md) → 生命周期 7：运营、扩张与转型 → 10 进阶系统 → [11 作品集](11-portfolio-and-interview.md)
 
 ## 先问是否需要复杂性
@@ -58,4 +61,4 @@ Agent 评测要关注轨迹和最终外部状态；设置步骤/时间/费用预
 
 ---
 
-⬅️ [09 指标商业](09-metrics-and-business.md) · 🗺️ [课程首页](../README.md) · ➡️ [11 作品集](11-portfolio-and-interview.md)
+⬅️ [17 传统 AI 与决策产品](17-traditional-ai-and-decision-products.md) · 🗺️ [课程首页](../README.md) · ➡️ [18 平台、组合与领导力](18-platform-portfolio-and-leadership.md)

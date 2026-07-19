@@ -1,5 +1,8 @@
 # 04｜AI 产品方案设计
 
+> [!TIP]
+> 用户旅程、服务蓝图、信息架构、原型、用户故事、验收和敏捷协作先见[14 产品设计与交付](14-product-design-and-delivery.md)；本章在其上增加 AI 数据流、概率输出和工具权限。
+
 > 🧭 **位置**：[课程首页](../README.md) → 生命周期 3：策略、方案与验证 → 04 方案设计 → [05 数据与评测](05-data-and-evaluation.md)
 
 ## 学完你应该能做到
@@ -70,4 +73,4 @@
 
 ---
 
-⬅️ [03 机会发现](03-opportunity-discovery.md) · 🗺️ [课程首页](../README.md) · ➡️ [05 数据与评测](05-data-and-evaluation.md)
+⬅️ [14 产品设计与交付](14-product-design-and-delivery.md) · 🗺️ [课程首页](../README.md) · ➡️ [15 产品分析与实验](15-product-analytics-and-experimentation.md)

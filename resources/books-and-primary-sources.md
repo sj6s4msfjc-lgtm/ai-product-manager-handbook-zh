@@ -11,6 +11,8 @@
 | [INSPIRED / EMPOWERED / TRANSFORMED（SVPG 官方书目）](https://www.svpg.com/books/) | 产品团队怎样发现、交付并持续创造价值 | 用一页纸写清团队职责、风险与决策权 | [00 角色与地图](../docs/00-role-and-roadmap.md) |
 | [Continuous Discovery Habits（作者官方介绍）](https://www.producttalk.org/continuous-discovery-habits/) | 怎样持续访谈、发现机会并验证假设 | 一棵机会解决方案树和一个最小假设测试 | [03 机会发现](../docs/03-opportunity-discovery.md) |
 | [The Mom Test（作者官网）](https://www.momtestbook.com/) | 怎样避免诱导式访谈和“礼貌性好评” | 把 10 个意见题改成行为与证据题 | [01 基本功](../docs/01-product-fundamentals.md) |
+| [Good Strategy/Bad Strategy（Penguin Random House）](https://www.penguinrandomhouse.com/books/208668/good-strategy-bad-strategy-by-richard-rumelt/) | 怎样区分真正的战略与目标/口号堆叠 | 写出诊断、指导方针、协调行动和明确不做 | [13 市场战略](../docs/13-market-strategy-and-business-model.md) |
+| [Trustworthy Online Controlled Experiments（Cambridge University Press）](https://www.cambridge.org/core/books/trustworthy-online-controlled-experiments/D97B26382EB0EB2DC2019A7A7B518F59) | 怎样可靠设计、分析和运营 A/B 实验 | 一份含假设、指标、样本、护栏和可信度检查的实验计划 | [15 数据实验](../docs/15-product-analytics-and-experimentation.md) |
 
 > ⚠️ 书中的框架是思考辅助，不是统一答案。行业、组织阶段和产品类型不同，退出标准与证据强度也不同。
 

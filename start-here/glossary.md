@@ -21,6 +21,20 @@
 | 上市策略 | Go-to-Market / GTM | 让目标客户知道、采用、购买并成功使用产品的计划 | 产品如何进入市场 | 营销活动、发布公告 | [09 指标商业](../docs/09-metrics-and-business.md) · 基础 |
 | 获客成本 | Customer Acquisition Cost / CAC | 获得一个付费客户平均花多少销售和营销成本 | 增长是否经济可持续 | 单次广告点击成本 | [09 指标商业](../docs/09-metrics-and-business.md) · 基础 |
 | 客户终身价值 | Lifetime Value / LTV | 一个客户在关系期内贡献的预期毛利 | 能承受多少获客与服务成本 | 收入、客单价 | [09 指标商业](../docs/09-metrics-and-business.md) · 基础 |
+| 利益相关方 | Stakeholder | 能影响产品或会被产品结果影响的人和组织 | 谁参与、决定、使用、维护或承担风险 | 用户、客户 | [12 业务环境](../docs/12-business-context-and-stakeholders.md) · 基础 |
+| 价值链 | Value Chain | 价值、成本、信息与风险如何在多方之间流动 | 产品改变怎样进入业务结果 | 用户旅程 | [12 业务环境](../docs/12-business-context-and-stakeholders.md) · 基础 |
+| 产品愿景 | Product Vision | 对目标用户未来更好状态的长期描述 | 长期要创造什么改变 | 公司口号、路线图 | [12 业务环境](../docs/12-business-context-and-stakeholders.md) · 基础 |
+| 产品战略 | Product Strategy | 服务谁、解决什么、凭什么赢并明确不做什么 | 有限资源投向哪里 | 愿景、功能清单 | [13 市场战略](../docs/13-market-strategy-and-business-model.md) · 基础 |
+| 定位 | Positioning | 相对主要替代方案，在目标用户心中占据的独特价值位置 | 为什么目标用户选择你 | 品牌口号、差异功能 | [13 市场战略](../docs/13-market-strategy-and-business-model.md) · 基础 |
+| 商业模式 | Business Model | 谁获得价值、谁付费、怎样收费和承担成本 | 产品如何可持续 | 定价、收入预测 | [13 市场战略](../docs/13-market-strategy-and-business-model.md) · 基础 |
+| 目标与关键结果 | Objectives and Key Results / OKR | 用定性目标与可衡量结果对齐阶段性改变 | 一段时间要改变什么结果 | 任务清单、KPI | [13 市场战略](../docs/13-market-strategy-and-business-model.md) · 基础 |
+| 路线图 | Roadmap | 围绕结果和机会安排优先级、依赖与学习的计划 | 先验证/交付什么 | 功能排期、项目甘特图 | [13 市场战略](../docs/13-market-strategy-and-business-model.md) · 基础 |
+| 用户旅程图 | User Journey Map | 按时间展示用户完成任务的步骤、触点、感受与痛点 | 体验在哪一步中断 | 服务蓝图、流程图 | [14 设计交付](../docs/14-product-design-and-delivery.md) · 基础 |
+| 服务蓝图 | Service Blueprint | 把用户可见体验与后台人员、流程、系统连接起来 | 复杂服务如何端到端运作 | 用户旅程、系统架构 | [14 设计交付](../docs/14-product-design-and-delivery.md) · 基础 |
+| 信息架构 | Information Architecture / IA | 信息的分组、命名、层级、导航与查找方式 | 用户怎样找到并理解内容 | 技术架构、页面布局 | [14 设计交付](../docs/14-product-design-and-delivery.md) · 基础 |
+| 用户故事 | User Story | 从角色、目标和价值表达一小块需求 | 为什么需要这个增量 | JTBD、验收标准 | [14 设计交付](../docs/14-product-design-and-delivery.md) · 基础 |
+| 验收标准 | Acceptance Criteria | 在明确条件下必须出现的可观察结果 | 怎样判断需求完成 | 测试用例、目标指标 | [14 设计交付](../docs/14-product-design-and-delivery.md) · 基础 |
+| 可用性测试 | Usability Testing | 观察目标用户在不被指导时能否完成任务 | 方案是否易懂易用 | 满意度调查、A/B 测试 | [14 设计交付](../docs/14-product-design-and-delivery.md) · 基础 |
 | 内容治理 | Content Governance | 管理内容创建、审核、版本、权限、更新和退役的责任体系 | 哪些内容可信、由谁维护 | 内容运营、向量库 | [独立页](../concepts/content-governance.md) · 基础 |
 | 系统集成 | System Integration | 与账户、订单、权限等真实系统安全交换数据和动作 | 产品能否理解状态并完成闭环 | API、数据导入 | [独立页](../concepts/system-integration.md) · 基础 |
 
@@ -47,6 +61,12 @@
 | 采样温度 | Temperature | 调节模型在候选输出之间采样随机性的参数 | 同一输入需要多稳定或多发散 | 正确性、事实依据 | [02 AI 基础](../docs/02-ai-ml-llm-foundations.md) · AI 必修 |
 | 自然语言处理 | Natural Language Processing / NLP | 让机器分析、理解或生成语言的技术领域 | 文本、语音转写等任务需要什么能力 | LLM、语音识别 | [02 AI 基础](../docs/02-ai-ml-llm-foundations.md) · 岗位专项 |
 | 计算机视觉 | Computer Vision / CV | 让机器分析图片或视频的技术领域 | 图片、视频和视觉质检怎样自动处理 | OCR、多模态模型 | [02 AI 基础](../docs/02-ai-ml-llm-foundations.md) · 岗位专项 |
+| 分类 | Classification | 为对象预测离散类别或概率 | 识别欺诈、流失、意图等 | 回归、聚类 | [17 传统 AI](../docs/17-traditional-ai-and-decision-products.md) · AI 必修 |
+| 回归 | Regression | 预测连续数值 | 估计需求、价格或到达时间 | 分类、因果回归 | [17 传统 AI](../docs/17-traditional-ai-and-decision-products.md) · 岗位专项 |
+| 排序 | Ranking | 根据相关性和目标给候选项安排顺序 | 搜索/推荐先展示什么 | 分类、召回 | [17 传统 AI](../docs/17-traditional-ai-and-decision-products.md) · 岗位专项 |
+| 数据漂移 | Data Drift | 线上输入分布相对训练或评测数据发生变化 | 模型是否仍适应真实数据 | 概念漂移、模型版本变化 | [17 传统 AI](../docs/17-traditional-ai-and-decision-products.md) · AI 必修 |
+| 概念漂移 | Concept Drift | 输入与真实结果之间的关系随时间变化 | 旧模型规律是否失效 | 数据漂移 | [17 传统 AI](../docs/17-traditional-ai-and-decision-products.md) · 岗位专项 |
+| 多租户 | Multi-tenancy | 多个组织共享平台但数据、配置、性能和账单隔离 | 平台怎样安全规模化 | 多用户、权限组 | [18 平台领导力](../docs/18-platform-portfolio-and-leadership.md) · 岗位专项 |
 
 ## 指标、实验、工程与治理
 
@@ -67,6 +87,19 @@
 | 基线 | Baseline | 在采用新方案前可重复测量的当前表现或简单对照方案 | 新方案是否真的带来增量 | 目标值、行业平均 | [05 Eval](../docs/05-data-and-evaluation.md) · 基础 |
 | 责任人 | Owner | 对一项内容、指标、风险或决策最终负责并推动闭环的人 | 出问题时谁维护、审批和响应 | 参与者、执行人 | [08 安全治理](../docs/08-safety-governance.md) · 基础 |
 | 用户体验 | User Experience / UX | 用户完成任务时对可用性、理解、控制、信任和感受的整体体验 | 产品是否让用户有效且安心地完成任务 | 界面美观、用户满意度 | [06 AI 体验](../docs/06-ai-ux.md) · 基础 |
+| 漏斗 | Funnel | 按顺序观察用户在关键步骤的进入与流失 | 哪一步阻碍转化 | 用户路径、留存 | [15 数据实验](../docs/15-product-analytics-and-experimentation.md) · 基础 |
+| 留存 | Retention | 一批用户之后是否持续回来获得核心价值 | 产品是否有重复价值 | 活跃、复购 | [15 数据实验](../docs/15-product-analytics-and-experimentation.md) · 基础 |
+| 队列分析 | Cohort Analysis | 按共同起点、版本或特征分组比较后续表现 | 平均数下哪些群体不同 | 用户分群、A/B | [15 数据实验](../docs/15-product-analytics-and-experimentation.md) · 基础 |
+| 统计显著性 | Statistical Significance | 观察到的差异在“无真实效果”假设下是否足够少见 | 实验差异是否可能只是随机波动 | 业务显著性、效果大小 | [15 数据实验](../docs/15-product-analytics-and-experimentation.md) · 基础 |
+| 置信区间 | Confidence Interval | 由抽样方法得到的效果范围，用来表达估计不确定性 | 效果可能有多大 | 概率区间、p 值 | [15 数据实验](../docs/15-product-analytics-and-experimentation.md) · 基础 |
+| 因果关系 | Causality | 一个改变确实导致另一个结果改变 | 改动是否真正产生效果 | 相关性、前后对比 | [15 数据实验](../docs/15-product-analytics-and-experimentation.md) · 基础 |
+| 客户成功 | Customer Success / CS | 主动帮助客户持续获得承诺业务结果 | B2B 如何采用、续费和扩张 | 客服、实施 | [16 GTM](../docs/16-gtm-growth-and-customer-success.md) · 基础 |
+| 净收入留存 | Net Revenue Retention / NRR | 同一批客户续费、扩张和流失后的收入保留比例 | B2B 存量客户价值是否增长 | 客户留存率、毛收入留存 | [16 GTM](../docs/16-gtm-growth-and-customer-success.md) · 基础 |
+| 开发者体验 | Developer Experience / DX | 开发者从理解、接入、调试到运营平台的整体体验 | API/平台是否容易可靠使用 | API 功能、用户体验 | [18 平台领导力](../docs/18-platform-portfolio-and-leadership.md) · 岗位专项 |
+| 限流 | Rate Limit | 限制单位时间请求量以保护系统和公平使用 | 突发流量怎样不拖垮平台 | 配额、并发数 | [18 平台领导力](../docs/18-platform-portfolio-and-leadership.md) · 岗位专项 |
+| 配额 | Quota | 限制一个周期可消费的总资源 | 预算与资源怎样分配 | 限流、价格套餐 | [18 平台领导力](../docs/18-platform-portfolio-and-leadership.md) · 岗位专项 |
+| 恢复时间目标 | Recovery Time Objective / RTO | 事故后服务最多可中断多久 | 恢复速度怎样定目标 | SLO、RPO | [18 平台领导力](../docs/18-platform-portfolio-and-leadership.md) · 岗位专项 |
+| 恢复点目标 | Recovery Point Objective / RPO | 事故中最多可接受丢失多少时间范围的数据 | 备份频率怎样定 | RTO、数据保留期 | [18 平台领导力](../docs/18-platform-portfolio-and-leadership.md) · 岗位专项 |
 
 ## 零基础还会遇到的常用缩写
 
@@ -91,6 +124,19 @@
 | RICE | Reach、Impact、Confidence、Effort | 用覆盖、影响、信心和投入显式比较优先级假设 |
 | ICE | Impact、Confidence、Ease | 更轻量的影响、信心、易实现度排序方法 |
 | STAR-A | Situation、Task、Action、Result、Afterthought | 用情境、任务、行动、结果和复盘表达真实项目经历 |
+| ROI | Return on Investment，投资回报 | 比较投入与可归因收益，需注明周期、风险和假设 |
+| KPI | Key Performance Indicator，关键绩效指标 | 持续监控重要结果，不等于 OKR 或任务数量 |
+| KR | Key Result，关键结果 | OKR 中衡量目标是否取得进展的结果，不应写成功能交付 |
+| PLG | Product-Led Growth，产品驱动增长 | 依靠产品体验完成获客、激活、扩散和付费转换 |
+| AARRR | Acquisition、Activation、Retention、Revenue、Referral | 从获客到推荐观察增长闭环 |
+| PoC | Proof of Concept，概念验证 | 用有限范围证明技术或业务关键点可行，不等于可上线产品 |
+| CTR | Click-Through Rate，点击率 | 曝光后发生点击的比例，不能单独代表长期价值 |
+| AUC | Area Under the ROC Curve，ROC 曲线下面积 | 衡量分类模型跨阈值的区分能力，不直接给出业务阈值 |
+| MAE/RMSE | Mean Absolute Error / Root Mean Squared Error，平均绝对误差/均方根误差 | 衡量连续预测误差，RMSE 对大误差更敏感 |
+| NDCG/MRR | Normalized Discounted Cumulative Gain / Mean Reciprocal Rank | 衡量排序质量，分别关注整体前列相关性和首个相关结果位置 |
+| SSO | Single Sign-On，单点登录 | 用户通过统一身份系统登录，是企业权限集成的基础 |
+| DPA | Data Processing Agreement，数据处理协议 | 约定个人数据处理目的、责任、保护与子处理方 |
+| RACI/DACI | Responsible/Accountable/Consulted/Informed；Driver/Approver/Contributors/Informed | 明确执行、负责、决策、协作和知会角色 |
 
 ## 最常混淆的八组概念
 

@@ -1,5 +1,8 @@
 # 09｜指标、增长与商业化
 
+> [!TIP]
+> 市场、定位和商业模式见[13 市场战略](13-market-strategy-and-business-model.md)；B2C/B2B/API 的获客、激活、定价、实施、客户成功和续费见[16 GTM 与客户成功](16-gtm-growth-and-customer-success.md)。
+
 > 🧭 **位置**：[课程首页](../README.md) → 生命周期 6：采用、增长与商业化 → 09 指标商业 → [10 进阶系统](10-advanced-systems.md)
 
 ## 学完你应该能做到
@@ -66,4 +69,4 @@
 
 ---
 
-⬅️ [08 安全治理](08-safety-governance.md) · 🗺️ [课程首页](../README.md) · ➡️ [10 进阶系统](10-advanced-systems.md)
+⬅️ [16 GTM 与客户成功](16-gtm-growth-and-customer-success.md) · 🗺️ [课程首页](../README.md) · ➡️ [17 传统 AI 与决策产品](17-traditional-ai-and-decision-products.md)
