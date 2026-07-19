@@ -1,5 +1,7 @@
 # 08｜安全、隐私与负责任 AI
 
+> 🧭 **位置**：[课程首页](../README.md) → 生命周期 5：测试、验收与发布 → 08 安全治理 → [09 指标商业](09-metrics-and-business.md)
+
 ## 安全不是第九周才开始
 
 从第一条样本就加入证据不足、敏感请求和越权问题。本章负责系统化，而不是第一次考虑风险。
@@ -48,10 +50,16 @@
 
 红队覆盖恶意与非恶意失败：越狱、提示注入、数据提取、歧视、危险建议、工具越权、间接注入、多轮累积、编码/多语言绕过和资源耗尽。将发现转为回归测试，而不是一次性演示。
 
-## 安全速查卡
+## 本节小结：风险要有预防、检测和响应
 
 > 对每个风险写清受影响者、触发、概率、严重度、预防、检测、响应、残余风险和Owner。提示词不是权限或安全边界。
 
 ## 项目任务与开源实验
 
 阅读[风险登记示例](../projects/customer-support-assistant/artifacts/risk-register-example.md)，再完成[OWASP/Promptfoo红队Lab](../labs/open-source-labs.md)。至少把5条发现加入回归集。
+
+参考分析与评分见[08 项目任务示范](../exercises/answers/chapter-projects.md#08安全与治理)。
+
+---
+
+⬅️ [07 交付运营](07-delivery-and-llmops.md) · 🗺️ [课程首页](../README.md) · ➡️ [09 指标商业](09-metrics-and-business.md)
