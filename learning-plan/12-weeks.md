@@ -2,6 +2,8 @@
 
 每周 8—12 小时。默认完成[企业知识库客服助手](../projects/customer-support-assistant/README.md)，并用对比案例检验迁移。每周都提交原始证据、分析过程、产出和复盘。
 
+开始前先阅读[产品完整生命周期](../start-here/product-lifecycle.md)和[产品类型分支](../start-here/product-type-branches.md)。12 周不是另一套目录，而是把完整生命周期压缩成可执行节奏；每周都标出自己位于发现、验证、交付还是运营循环。
+
 ## 第 0 周：准备与第一次成功运行
 
 学习：[零基础准备](../start-here/00-before-you-start.md)、[术语表](../start-here/glossary.md)。
@@ -14,7 +16,7 @@
 
 ## 第 1 周：从原始行为发现问题
 
-学习：[产品基本功的问题发现](../docs/01-product-fundamentals.md)。
+学习：[业务环境与利益相关方](../docs/12-business-context-and-stakeholders.md)、[产品基本功的问题发现](../docs/01-product-fundamentals.md)。
 
 动手：标注四段访谈中的事实、原话和推断，画问题树。
 
@@ -24,7 +26,7 @@
 
 ## 第 2 周：用户、JTBD、市场与策略
 
-学习：细分、JTBD、TAM/SAM/SOM、机会比较和策略。
+学习：[市场、竞争、定位与商业模式](../docs/13-market-strategy-and-business-model.md)，并复习细分、JTBD、TAM/SAM/SOM、机会比较和策略。
 
 动手：选择首个细分，写功能/情绪/社会任务，建立带公式和假设的市场模型。
 
@@ -54,7 +56,7 @@
 
 ## 第 5 周：AI PRD 与失败体验
 
-学习：[方案设计](../docs/04-solution-design.md)和[AI体验](../docs/06-ai-ux.md)。
+学习：[产品设计与交付](../docs/14-product-design-and-delivery.md)、[方案设计](../docs/04-solution-design.md)和[AI体验](../docs/06-ai-ux.md)。
 
 动手：完成成功、澄清、拒答、降级、人工接管；写AI PRD。
 
@@ -64,11 +66,11 @@
 
 ## 第 6 周：最小 Eval，不等产品做完
 
-学习：[数据与评测](../docs/05-data-and-evaluation.md)。
+学习：[产品分析与实验](../docs/15-product-analytics-and-experimentation.md)和[数据与评测](../docs/05-data-and-evaluation.md)。
 
 动手：人工评项目12条Eval，扩充到至少30条，包含普通、同义、边界、对抗、高风险和拒答。
 
-产出：Rubric、错误分类、搜索基线成绩和高风险阻断项。
+产出：评分量表（Rubric）、错误分类、搜索基线成绩和高风险阻断项。
 
 验收：能区分检索失败、生成失败和行为失败；不只报平均分。
 
@@ -92,29 +94,29 @@
 
 验收：每个高风险项都有预防、检测、响应、残余风险和Owner。
 
-## 第 9 周：用户测试与指标
+## 第 9 周：用户测试、采用与指标
 
-学习：[指标与商业](../docs/09-metrics-and-business.md)。
+学习：[GTM、增长与客户成功](../docs/16-gtm-growth-and-customer-success.md)和[指标与商业](../docs/09-metrics-and-business.md)。
 
 动手：让5位用户完成任务，记录过程、引用使用、修正、人工接管和最终成功。
 
-产出：指标树、观察记录、原型前后对比。
+产出：指标树、观察记录、原型前后对比、目标用户从知道产品到首次价值的采用路径。
 
 验收：不把满意度和生成次数当作任务成功。
 
-## 第 10 周：交付、监控和成本
+## 第 10 周：交付、监控、GTM 和成本
 
 学习：[LLMOps](../docs/07-delivery-and-llmops.md)。
 
-动手：设计Feature Flag、灰度、Trace、SLO、费用限制、降级和事故响应。
+动手：设计功能开关（Feature Flag）、灰度、链路追踪（Trace）、服务等级目标（SLO）、费用限制、降级和事故响应。
 
-产出：上线清单、监控看板草图、三档成本敏感性分析。
+产出：上线清单、监控看板草图、GTM/培训/支持计划、三档成本敏感性分析。
 
 验收：模型或供应商不可用时产品不会完全失控。
 
 ## 第 11 周：复杂系统的克制
 
-学习：[进阶系统](../docs/10-advanced-systems.md)，对比发票识别和会议Agent。
+学习：[传统 AI 与决策产品](../docs/17-traditional-ai-and-decision-products.md)、[进阶系统](../docs/10-advanced-systems.md)和[平台、组合与领导力](../docs/18-platform-portfolio-and-leadership.md)，对比发票识别和会议 Agent。
 
 动手：提出一个高级RAG或Agent改进，再用Eval证明复杂性是否值得。
 
@@ -122,11 +124,11 @@
 
 验收：允许结论是“不加入该组件”。
 
-## 第 12 周：作品集与答辩
+## 第 12 周：生命周期复盘、退场计划与答辩
 
-学习：[作品集与面试](../docs/11-portfolio-and-interview.md)。
+学习：[高级结业项目](../docs/19-senior-capstone.md)和[作品集与工作表达](../docs/11-portfolio-and-interview.md)。
 
-产出：8—12页案例，包含背景、证据、基线、决策、原型、Eval、风险、结果、限制和下一步；15分钟讲解。
+产出：8—12页案例，包含背景、证据、基线、决策、原型、Eval、风险、交付、采用、运营、结果、限制和下一步；另附继续/转型/退场决策与迁移计划；15分钟讲解。
 
 最终验收：所有重要结论可追溯到证据；未上线数据明确标为原型；能回答成本翻倍、数据撤回、模型下线和高风险失败等反事实。
 
@@ -140,3 +142,7 @@
 仍未知的问题：
 下周最小实验：
 ```
+
+---
+
+⬅️ [全课程自测](../exercises/self-checks.md) · 🗺️ [课程首页](../README.md) · ➡️ [贯穿项目](../projects/customer-support-assistant/README.md)

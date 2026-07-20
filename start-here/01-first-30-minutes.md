@@ -1,5 +1,7 @@
 # 30 分钟第一次体验：运行搜索基线
 
+> 🧭 **位置**：[课程首页](../README.md) → 第一次体验 → [00 角色与地图](../docs/00-role-and-roadmap.md)
+
 目标不是学会编程，而是建立第一个关键认知：在接入 AI 前，先测量简单方案能做到什么。
 
 ## 轻代码路线
@@ -38,3 +40,7 @@ python3 -m unittest projects/customer-support-assistant/app/test_search_baseline
 - 开始用证据而不是 Demo 判断 AI 是否必要
 
 下一步不是立刻接大模型，而是理解用户为什么找不到、问题有多大，以及什么结果才算改善。
+
+---
+
+⬅️ [产品完整生命周期](product-lifecycle.md) · 🗺️ [课程首页](../README.md) · ➡️ [00 角色与地图](../docs/00-role-and-roadmap.md)
