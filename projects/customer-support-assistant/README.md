@@ -54,13 +54,25 @@ python3 -m unittest projects/customer-support-assistant/app/test_search_baseline
 
 增加间接提示注入、冲突文档、越权查询和模糊问题。设计引用、澄清、拒答、人工接管和反馈。
 
-### M6：上线、采用与商业
+### M6：业务、市场与产品策略
 
-定义灰度、SLO、回滚、成本预算、上市策略（Go-to-Market，GTM）、采用漏斗和指标树。
+完成[业务环境与相关方](artifacts/business-and-stakeholders.md)和[市场战略与单位经济](artifacts/market-strategy-and-economics.md)。每个数字区分事实、教学假设和待验证。
 
-### M7：运营、转型与退场
+### M7：设计与交付
 
-定义内容和模型 Owner、反馈节奏、事故响应、版本回归，以及继续扩大、降级为搜索或停止产品的触发条件。写出用户迁移、权限撤销、数据归档和替代路径。
+完成[服务蓝图与状态机](artifacts/service-blueprint-and-state-machine.md)，覆盖正常、空、错、慢、越权、重复和人工接管状态。
+
+### M8：数据、上线与商业
+
+完成[指标与实验](artifacts/analytics-and-experiment-plan.md)和[GTM 与客户成功](artifacts/gtm-and-customer-success.md)，定义灰度、SLO、回滚、成本预算、采用漏斗和续费证据。
+
+### M9：运营与事故
+
+使用[运营看板与事故手册](artifacts/operations-and-incident-runbook.md)，完成一次越权或供应商故障演练。
+
+### M10：组合、转型与退场
+
+使用[组合评审与退场计划](artifacts/retirement-and-portfolio-review.md)，定义继续扩大、降级为搜索或停止的触发条件，以及用户迁移、权限撤销、数据归档和替代路径。
 
 ## 无代码路线
 

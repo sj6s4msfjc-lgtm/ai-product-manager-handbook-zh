@@ -65,7 +65,8 @@ flowchart LR
 ### 实战：一条贯穿项目 + 多个完整对比案例
 
 - **贯穿项目**：[企业知识库客服助手](projects/customer-support-assistant/README.md)。每章先讲通用方法，再展示它如何应用；它是例子，不是课程边界。
-- **对比案例**：[流失预测、发票识别、会议行动助手、内容 Copilot、AI 面试教练](case-library/README.md)。用于检验同一方法迁移到预测、多模态、Agent、创作和情绪信任产品时会怎样变化。
+- **专项完整案例**：[硬件巡检终端、校园双边市场、强监管医疗分诊、开源 AI 评测平台](case-library/README.md)。四类均从问题走到退场，可单独做全生命周期项目。
+- **对比案例**：[流失预测、发票识别、会议行动助手、内容 Copilot、AI 面试教练](case-library/README.md)。用于快速检验单个方法迁移到预测、多模态、Agent、创作和情绪信任产品时会怎样变化。
 - **开源实验**：[真实 GitHub 仓库任务导航](labs/open-source-labs.md)。明确读什么、运行什么、观察什么和提交什么。
 
 ## 零基础从这里开始
@@ -98,6 +99,7 @@ flowchart LR
 - [练习覆盖矩阵](exercises/coverage-matrix.md)
 - [全课程问题库（00—19，每题附参考答案）](exercises/question-bank.md)
 - [快速自测题与折叠答案](exercises/self-checks.md)
+- [第三版 14 项最终审计与验收证据](COURSE-AUDIT.md)
 
 ## 学完的最低标准
 

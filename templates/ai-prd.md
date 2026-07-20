@@ -1,4 +1,4 @@
-# AI PRD 模板
+# AI 产品需求文档（Product Requirements Document，PRD）模板
 
 ## 文档信息
 
